@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">RS Placide AI</string>
+    <string name="brand_header">RS PLACIDE AI</string>
+    <string name="brand_subtitle">Assistant Intelligent</string>
+    <string name="input_placeholder">Posez une question à RS PLACIDE AI</string>
+    <string name="input_placeholder_homework">Décrivez votre exercice ou question…</string>
+    <string name="input_placeholder_song">Thème, style musical, ambiance…</string>
+    <string name="input_placeholder_image">Décrivez l\'image à créer…</string>
+
+    <string name="mode_chat_title">Discussion et questions</string>
+    <string name="mode_chat_short">Discussion</string>
+    <string name="mode_chat_desc">Réponses instantanées, idées et échanges naturels</string>
+
+    <string name="mode_homework_title">Aide aux devoirs</string>
+    <string name="mode_homework_short">Devoirs</string>
+    <string name="mode_homework_desc">Explications étape par étape en maths, sciences et français</string>
+
+    <string name="mode_song_title">Écriture de chansons</string>
+    <string name="mode_song_short">Chansons</string>
+    <string name="mode_song_desc">Paroles originales, refrains et structures musicales</string>
+
+    <string name="mode_image_title">Génération d\'images</string>
+    <string name="mode_image_short">Images</string>
+    <string name="mode_image_desc">Création visuelle par intelligence artificielle</string>
+
+    <string name="welcome_title">Bienvenue sur RS PLACIDE AI</string>
+    <string name="welcome_subtitle">Votre compagnon IA moderne pour discuter, réussir vos devoirs, composer des chansons et créer des images.</string>
+    <string name="quick_test_label">Tester maintenant : « Bonjour RS PLACIDE AI, qui es-tu ? »</string>
+
+    <string name="cd_send_message">Envoyer la demande</string>
+    <string name="cd_microphone">Dicter au microphone</string>
+    <string name="cd_stop_microphone">Arrêter l\'écoute</string>
+    <string name="cd_attach_image">Joindre une image</string>
+    <string name="cd_remove_image">Retirer l\'image jointe</string>
+    <string name="cd_toggle_theme">Changer de thème</string>
+    <string name="cd_new_chat">Nouvelle conversation</string>
+    <string name="cd_copy_message">Copier la réponse</string>
+    <string name="cd_share_image">Partager l\'image</string>
+    <string name="cd_brand_logo">Logo RS PLACIDE AI</string>
+
+    <string name="listening_banner">Écoute en cours… Parlez maintenant</string>
+    <string name="generating_image_status">Création de l\'image en cours (30 à 60 s)…</string>
+    <string name="thinking_status">RS PLACIDE AI réfléchit…</string>
+    <string name="copied_snackbar">Réponse copiée dans le presse-papiers</string>
+    <string name="mic_permission_denied">Autorisez le microphone dans les paramètres pour utiliser la dictée vocale.</string>
+    <string name="mic_unavailable">La reconnaissance vocale n\'est pas disponible sur cet appareil.</string>
+    <string name="error_retry">Réessayer</string>
+</resources>

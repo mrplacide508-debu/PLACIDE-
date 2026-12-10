@@ -1,0 +1,6 @@
+{
+  "name": "RS Placide AI",
+  "description": "Assistant IA polyvalent pour la discussion, l'aide aux devoirs, l'écriture de chansons et la génération d'images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
